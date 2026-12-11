@@ -3,4 +3,4 @@ data/
 .venv/
 __pycache__/
 data/
-data_archive/
+data_archive/.idea/
