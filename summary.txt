@@ -1,0 +1,36 @@
+내가 외우려고 정리한 건데 혹시 오류 있으면 알려줘
+
+PAPERS
+Dixon 2012: ferroptosis가 존재한다. apoptosis와 distinct함. TEM상 특성 밝힘
+Jiang 2015: p53이 SLC7A11 발현 억제해 글루타치온 고갈시켜 ferroptosis 촉진
+Wang 2016: p53이 gene expression 말고 단백질 수준 변형에도 의존. p53 단백질이 아세틸화되어야 기능할 것.
+Xie 2017: p53이 DPP4 단백질을 핵 안으로 끌고 들어와 ferroptosis를 막는 메커니즘 nail함. 처음으로 대장암 세포로 실험
+The Cancer Genome Atlas 2012: 대장암에서의 p53 변이 비율이 약 40-60퍼센트
+
+
+CORE CONCEPTS
+p53: tumor suppressor gene 중 하나
+
+ferroptosis
+- 철이 촉매로 작용해 세포막 지질을 산화시킴.
+- apoptosis랑 TEM상 특성이 완전 다름
+  - ap: 조각나듯
+  - fe: 터지듯. 특성: 미토콘드리아의 {축소/외막 파열/크리스타 소실}
+
+SLC7A11 유전자(system Xc-의 핵심 요소)
+- cystine(안으로)/glutamate(밖으로) antiporter를 인코드함.
+
+정상 p53:
+- DPP4 끌고 들어가 지질 과산화 억제 -> erastin 내성
+변이 p53:
+- DPP4가 세포막에서 자유롭게 활동, 지질 과산화 -> erastin 민감
+
+erastin
+- system Xc- 차단 -> 시스테인 합성 x -> GPX4 활성 감소 -> 지질 과산화 축적 -> ferroptosis
+vs.
+ferrostatin-1
+- GPX4를 활성시켜 ferroptosis 안 일어나게 해 줌. 이거 써서 ferroptosis인지 아닌지 검증 가능
+
+CCD-18Co: 정상 대장 세포
+HCT116: p53 정상 대장암 세포주
+HT-29: p53 변이 대장암 세포주
